@@ -528,6 +528,7 @@
 // Header: { Authorization: <token> }
 
 {
+"conversationId" : 1
 }
 ```
 
