@@ -518,7 +518,7 @@
 
 ```json
 {
-
+"memberId" : 1
 }
 ```
 
@@ -545,7 +545,7 @@
         "id": 1,
         "name": "유저 1"
       },
-      "answerCount": 5
+      "tagCount": 5
     }
     // ...
   ]
