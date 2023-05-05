@@ -18,11 +18,9 @@
 
 //question 하고 conversation 이 같이 있을 필요가있나 싶어서 일단 주석처리함
 
-// + `question`
-//  1. ⭕ `POST` - `/api/question`: 질문 등록
-//  1. ❌ `GET` - `/api/question`: 질문들 조회  
-//  1. ❌ `GET` - `/api/question/{questionId}`: 특정 질문 상세 조회 // 여기 들어가는게 맞는지?
-//  1. ⭕ `DELETE` - `/api/question/{questionId}`: 특정 질문 삭제
+ + `question`
+  1. ⭕ `POST` - `/api/question`: 질문 등록
+  1. ⭕ `DELETE` - `/api/question/{questionId}`: 특정 질문 삭제
 
 
 + `conversation`
@@ -201,6 +199,66 @@
   "message": "'이름1'님의 회원탈퇴에 성공했습니다."
 }
 ```
+
+
+### 0️⃣ 질문 등록 ⭕
+
+`POST` - `/api/question`
+
++ `Status Code`
+  1. `201`: 질문 등록
+  1. `403`: 등록 권한 없음
+  1. `500`: 서버 에러
+
++ `request`
+
+```json
+// Header: { Authorization: <token> }
+
+{
+  "content": "<h1>대충</h1>\n<p>질문이 있어요</p>\n<code>const v = 10;</code>"
+}
+```
+
++ `response`
+
+```json
+{
+  "message" : "질문을 등록했습니다."
+}
+```
+
+
+
+### 4️⃣ 특정 질문 삭제 ⭕
+
+`DELETE` - `/api/question/{questionId}`
+
++ `Status Code`
+  1. `204`: 특정 질문 삭제
+  1. `403`: 삭제 권한 없음
+  1. `404`: 존재하지 않음
+  1. `500`: 서버 에러
+
++ `request`
+
+```json
+// Header: { Authorization: <token> }
+
+{
+  "questionId": 1
+}
+```
+
++ `response`
+
+```json
+{
+  "message": "질문을 삭제했습니다."
+}
+```
+
+
 
 
 
