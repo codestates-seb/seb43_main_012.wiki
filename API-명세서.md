@@ -247,7 +247,7 @@
 
 ```json
 {
-
+"conversationId" : 1
 }
 ```
 
@@ -256,14 +256,10 @@
 ```json
 {
   "message" : "특정 대화글을 불러왔습니다.",
+  "title" : 대화글 제목
   "questions": [
-     {
-     "conversationId" : 1,
-     "title" : "대화글 제목"
-     }
     {
       "id": 1,
-      "title" : "질문 제목 1",
       "content": "<h1>대충</h1>\n<p>질문이 있어요 - 1</p>\n<code>const v = 10;</code>",
       "createdAt": "시간값",
       "user": {
@@ -274,7 +270,6 @@
     },
     {
       "id": 1,
-      "title": "질문 제목 2",
       "content": "<h1>대충</h1>\n<p>질문이 있어요 - 2</p>\n<code>const v = 20;</code>",
       "createdAt": "시간값",
       "user": {
@@ -432,7 +427,7 @@
 
 ```json
 {
-  
+  "memberId" : 1
 }
 ```
 
@@ -441,9 +436,16 @@
 ```json
 {
   "message" : "히스토리 목록을 불러왔습니다.",
-  "questions": [
+  "conversation": [
     {
-    
+    "id" : 1
+    "title" : "1대화글 제목"
+    "question" : 대충 질문
+    }
+    {
+    "id" : 2
+    "title" : "2대화글 제목"
+    "question" : 대충 질문
     }
     // ...
   ]
@@ -452,9 +454,9 @@
 
 
 
-### 4️⃣ 특정 히스토리 삭제 ⭕
+### 4️⃣ 히스토리의 특정 대화글 삭제 ⭕
 
-`DELETE` - `/api/history/{historyId}`
+`DELETE` - `/api/history/{conversationId}`
 
 + `Status Code`
   1. `204`: 특정 히스토리 삭제
