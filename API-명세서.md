@@ -597,9 +597,8 @@
     },
     {
       "id": 1,
-      "title": "질문 제목 2",
-      "content": "<h1>대충</h1>\n<p>질문이 있어요 - 2</p>\n<code>const v = 20;</code>",
-      "user": {
+      "title": "태그 제목 2",
+            "user": {
         "id": 1,
         "name": "유저 1"
       },
